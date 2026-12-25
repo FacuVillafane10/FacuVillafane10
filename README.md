@@ -22,6 +22,16 @@ Aplicación web para llevar las finanzas del mes: gastos por tarjeta, cuotas, ga
 
 `React` · `Node.js` · `Express` · `PostgreSQL` · desplegada en `Vercel` + `Render` + `Neon`
 
+---
+
+**[Primera · Sitio de un hincha](https://github.com/FacuVillafane10/Club-Godoy-Cruz)** · [ver sitio](https://hinchadeprimera.netlify.app)
+
+Tabla, partidos y goleadores del fútbol argentino **con los colores del club de quien lo visita**. Los datos se actualizan solos cada hora, el marcador va en vivo, y tiene un prode para jugar entre amigos. Se instala como app en el celular.
+
+<a href="https://hinchadeprimera.netlify.app"><img src="https://raw.githubusercontent.com/FacuVillafane10/Club-Godoy-Cruz/main/docs/celular.jpg" alt="Primera, el sitio de un hincha, en el celular" width="640"></a>
+
+`HTML` · `Sass` · `Bootstrap` · `JavaScript` · `GitHub Actions` · desplegada en `Netlify`
+
 ### 🎓 Formación
 
 - **Carrera de Desarrollo Full Stack**, Coderhouse (agosto 2026), 106 horas a lo largo de 53 semanas: JavaScript, React y desarrollo backend con Node.js.
